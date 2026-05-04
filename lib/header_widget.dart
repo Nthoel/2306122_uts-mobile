@@ -1,14 +1,17 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 class HeaderWidget extends StatelessWidget {
   final String name;
   final String job;
   final int level;
+  final String rank;
   const HeaderWidget({
     super.key,
     this.name = "Si Bolang",
     this.job = "Petualang",
     this.level = 999,
+    this.rank = "A",
   });
 
   @override
@@ -74,6 +77,23 @@ class HeaderWidget extends StatelessWidget {
                   ),
                 ),
               ],
+            ),
+          ),
+          Container(
+            padding: EdgeInsets.symmetric(horizontal: 24),
+            decoration: BoxDecoration(
+              color: Colors.white.withAlpha(32),
+              borderRadius: BorderRadius.circular(12),
+            ),
+            child: Text(
+              rank,
+              style: GoogleFonts.bubblegumSans(
+                textStyle: TextStyle(
+                  color: const Color.fromARGB(255, 0, 0, 0),
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
             ),
           ),
         ],
